@@ -11,6 +11,7 @@ Each package is published independently on Packagist, so pull in only what you n
 | [`projectmata/mobile-biometrics`](./mobile-biometrics)             | Fingerprint / Face ID / device-credential authentication.                 | `composer require projectmata/mobile-biometrics`     |
 | [`projectmata/mobile-device-sensors`](./mobile-device-sensors)     | Motion snapshot, proximity sensor, moving/not-moving inference.           | `composer require projectmata/mobile-device-sensors` |
 | [`projectmata/mobile-geolocation`](./mobile-geolocation)           | Current position with permission handling (Fused Location / CoreLocation).| `composer require projectmata/mobile-geolocation`    |
+| [`projectmata/mobile-openvpn`](./mobile-openvpn)                   | OpenVPN client bridge — connect, disconnect, status. Requires a native OpenVPN runtime (ics-openvpn / OpenVPNAdapter). | `composer require projectmata/mobile-openvpn`        |
 | [`projectmata/mobile-secure-storage`](./mobile-secure-storage)     | Encrypted key-value storage (Android Keystore / iOS Keychain).            | `composer require projectmata/mobile-secure-storage` |
 
 ## Shared requirements
@@ -56,6 +57,7 @@ packages/projectmata/
 ├── mobile-biometrics/       → github.com/<org>/mobile-biometrics       → projectmata/mobile-biometrics
 ├── mobile-device-sensors/   → github.com/<org>/mobile-device-sensors   → projectmata/mobile-device-sensors
 ├── mobile-geolocation/      → github.com/<org>/mobile-geolocation      → projectmata/mobile-geolocation
+├── mobile-openvpn/          → github.com/<org>/mobile-openvpn          → projectmata/mobile-openvpn
 └── mobile-secure-storage/   → github.com/<org>/mobile-secure-storage   → projectmata/mobile-secure-storage
 ```
 
