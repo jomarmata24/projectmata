@@ -1,0 +1,43 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "projectmata/mobile-plugins-workspace",
+    "description": "Development workspace for the Projectmata NativePHP mobile plugin suite. Running `composer install` here links all four local plugin packages into a shared vendor directory for development and testing.",
+    "type": "project",
+    "license": "MIT",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "mobile-biometrics",
+            "options": { "symlink": true }
+        },
+        {
+            "type": "path",
+            "url": "mobile-device-sensors",
+            "options": { "symlink": true }
+        },
+        {
+            "type": "path",
+            "url": "mobile-geolocation",
+            "options": { "symlink": true }
+        },
+        {
+            "type": "path",
+            "url": "mobile-secure-storage",
+            "options": { "symlink": true }
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "projectmata/mobile-biometrics": "^1.0",
+        "projectmata/mobile-device-sensors": "^1.0",
+        "projectmata/mobile-geolocation": "^1.0",
+        "projectmata/mobile-secure-storage": "^1.0"
+    },
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

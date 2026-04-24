@@ -1,0 +1,38 @@
+{
+  "name": "projectmata/mobile-secure-storage",
+  "display_name": "Projectmata Secure Storage",
+  "namespace": "SecureStorage",
+  "bridge_functions": [
+    {
+      "name": "SecureStorage.SetItem",
+      "android": "com.projectmata.mobilesecurestorage.SecureStoragePlugin.SetItem",
+      "ios": "SecureStoragePlugin.SetItem"
+    },
+    {
+      "name": "SecureStorage.GetItem",
+      "android": "com.projectmata.mobilesecurestorage.SecureStoragePlugin.GetItem",
+      "ios": "SecureStoragePlugin.GetItem"
+    },
+    {
+      "name": "SecureStorage.RemoveItem",
+      "android": "com.projectmata.mobilesecurestorage.SecureStoragePlugin.RemoveItem",
+      "ios": "SecureStoragePlugin.RemoveItem"
+    },
+    {
+      "name": "SecureStorage.Clear",
+      "android": "com.projectmata.mobilesecurestorage.SecureStoragePlugin.Clear",
+      "ios": "SecureStoragePlugin.Clear"
+    }
+  ],
+  "android": {
+    "min_version": 33,
+    "dependencies": {
+      "implementation": [
+        "androidx.security:security-crypto:1.1.0-alpha06"
+      ]
+    }
+  },
+  "ios": {
+    "min_version": "18.2"
+  }
+}

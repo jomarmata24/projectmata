@@ -1,0 +1,31 @@
+{
+  "name": "projectmata/mobile-device-sensors",
+  "display_name": "Projectmata Device Sensors",
+  "namespace": "DeviceSensors",
+  "bridge_functions": [
+    {
+      "name": "DeviceSensors.GetSnapshot",
+      "android": "com.projectmata.mobiledevicesensors.DeviceSensorsPlugin.GetSnapshot",
+      "ios": "DeviceSensorsPlugin.GetSnapshot"
+    },
+    {
+      "name": "DeviceSensors.IsProximityAvailable",
+      "android": "com.projectmata.mobiledevicesensors.DeviceSensorsPlugin.IsProximityAvailable",
+      "ios": "DeviceSensorsPlugin.IsProximityAvailable"
+    },
+    {
+      "name": "DeviceSensors.RequestMotionPermission",
+      "android": "com.projectmata.mobiledevicesensors.DeviceSensorsPlugin.RequestMotionPermission",
+      "ios": "DeviceSensorsPlugin.RequestMotionPermission"
+    }
+  ],
+  "android": {
+    "min_version": 33
+  },
+  "ios": {
+    "min_version": "18.2",
+    "info_plist": {
+      "NSMotionUsageDescription": "This app reads motion sensors to infer whether the device is moving."
+    }
+  }
+}
